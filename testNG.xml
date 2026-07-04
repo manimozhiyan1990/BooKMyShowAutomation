@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="BookMyShow Suite">
+    <test name="Browser Test">
+        <parameter name="browser" value="chrome">
+
+            <classes>
+<!--                 <class name="tests.HomePageTest"></class>-->
+                 <class name="tests.SearchMovieTest"></class>
+            </classes>
+        </parameter>
+    </test>
+</suite>

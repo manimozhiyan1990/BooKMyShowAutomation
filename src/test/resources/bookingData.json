@@ -1,0 +1,29 @@
+[
+  {
+    "testCaseId": "TC001",
+    "city": "Chennai",
+    "movieName": "Alpha",
+    "theatre": "PVR",
+    "showDate": "10-Jul-2026",
+    "showTime": "10:00 AM",
+    "seatCount": 2
+  },
+  {
+    "testCaseId": "TC002",
+    "city": "Chennai",
+    "movieName": "Gatta Kusthi 2",
+    "theatre": "INOX",
+    "showDate": "11-Jul-2026",
+    "showTime": "7:30 PM",
+    "seatCount": 3
+  },
+  {
+    "testCaseId": "TC003",
+    "city": "Chennai",
+    "movieName": "Con City",
+    "theatre": "PVR",
+    "showDate": "12-Jul-2026",
+    "showTime": "4:00 PM",
+    "seatCount": 1
+  }
+]
